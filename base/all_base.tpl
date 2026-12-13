@@ -363,7 +363,7 @@ http-request https?:\/\/.*\.iqiyi\.com\/.*authcookie= script-path=https://raw.gi
 {% if request.target == "loon" %}
 
 [General]
-#!date = 2026-5-1
+#!date = 2026-12-13
 # IPV6 启动与否
 ip-mode = ipv4-only
 ipv6-vif = off
@@ -547,12 +547,12 @@ https://raw.githubusercontent.com/mieqq/mieqq/master/skip-proxy-lists.sgmodule, 
 http://script.hub/file/_start_/https://raw.githubusercontent.com/Suyu6/sub/master/rules/Unlock.qxrewrite/_end_/Unlock.plugin?type=qx-rewrite&target=loon-plugin, tag=「合集1」会员破解, enabled = true
 http://script.hub/file/_start_/https://raw.githubusercontent.com/yqc007/QuantumultX/master/LightBeautyCamCrack.js/_end_/LightBeautyCamCrack.plugin?type=qx-rewrite&target=loon-plugin, tag=「轻颜相机5.2.1」会员破解, enabled = false
 https://raw.githubusercontent.com/Keywos/rule/main/loon/TikTok.plugin, policy = GlobalMedia, tag=「TikTok」解锁区域, enabled = false
-https://raw.githubusercontent.com/app2smile/rules/master/plugin/spotify.plugin, tag=「Spotify」解锁, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Spotify.lpx, tag=「Spotify」解锁, enabled = true
 https://raw.githubusercontent.com/NobyDa/Script/master/Surge/JS/Polarr.js, tag=「泼辣修图」解锁, enabled = true
 # 功能增强
-https://github.com/BiliUniverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin, tag=自定义「哔哩哔哩粉白」主界面, enabled = true
-https://github.com/BiliUniverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=自动化「哔哩哔哩粉白」线路及全区搜索, enabled = true
-https://github.com/BiliUniverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, tag=重定向「哔哩哔哩」线路, enabled = true
+https://github.com/Biliverse/Enhanced/releases/latest/download/BiliBili.Enhanced.plugin, tag=自定义「哔哩哔哩粉白」主界面, enabled = true
+https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plugin, tag=自动化「哔哩哔哩粉白」线路及全区搜索, enabled = true
+https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, tag=重定向「哔哩哔哩」线路, enabled = true
 https://github.com/DualSubs/Universal/releases/latest/download/DualSubs.Universal.plugin, tag=「流媒体平台」字幕增强及双语模块, enabled = true
 https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.plugin, tag=「Spotify」歌词增强及双语模块, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Google.lpx, tag=「Google」重定向, enabled = false
@@ -560,14 +560,14 @@ https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, tag=「HTTPDNS」禁止, enab
 https://kelee.one/Tool/Loon/Lpx/LoonGallery.lpx, policy = B1gProxy, enabled = false
 https://kelee.one/Tool/Loon/Lpx/Fileball_mount.lpx, tag=「Fileball」挂载增强, enabled = false
 https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx, tag=「京东」比价脚本, enabled = true
-https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.lpx, tag=iRingo「WeatherKit」, enabled=true
-https://github.com/NSRingo/Weather/raw/main/modules/Weather.plugin, tag=iRingo「天气」, enabled=true
-https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.plugin, tag=iRingo「定位服务」, enabled=true
-https://github.com/NSRingo/MapKit/releases/latest/download/iRingo.Maps.plugin, tag=iRingo「MapKit」, enabled=true
-https://github.com/NSRingo/TV/releases/latest/download/iRingo.TV.plugin, tag=iRingo「Apple TV」, enabled=true
-https://github.com/NSRingo/News/releases/latest/download/iRingo.News.plugin, policy=AutoNA 🇺🇲, tag=iRingo「Apple News」, enabled=true
-https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx, tag=iRingo「WeatherKit-Rewrite」, enabled=true
-https://github.com/NSRingo/MapKit/raw/main/modules/iRingo.MapKit.Rewrite.lpx, tag=iRingo「MapKit-Rewrite」, enabled=true
+https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.lpx, tag=iRingo「WeatherKit」, enabled = true
+https://github.com/NSRingo/Weather/raw/main/modules/Weather.plugin, tag=iRingo「天气」, enabled = true
+https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.plugin, tag=iRingo「定位服务」, enabled = true
+https://github.com/NSRingo/MapKit/releases/latest/download/iRingo.Maps.plugin, tag=iRingo「MapKit」, enabled = true
+https://github.com/NSRingo/TV/releases/latest/download/iRingo.TV.plugin, tag=iRingo「Apple TV」, enabled = true
+https://github.com/NSRingo/News/releases/latest/download/iRingo.News.plugin, policy=AutoNA 🇺🇲, tag=iRingo「Apple News」, enabled = true
+https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx, tag=iRingo「WeatherKit-Rewrite」, enabled = true
+https://github.com/NSRingo/MapKit/raw/main/modules/iRingo.MapKit.Rewrite.lpx, tag=iRingo「MapKit-Rewrite」, enabled = true
 https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, tag=「QuickSearch」增强, enabled = false
 https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, tag=「节点」检测, enabled = true
 http://script.hub/file/_start_/https://gist.githubusercontent.com/RavelloH/68ed0626dae69a1ce7c8ad6887087ea1/raw/main.snippet/_end_/main.plugin?type=qx-rewrite&target=loon-plugin&del=true&jqEnabled=truet, tag=「reddit」翻译增强, enabled = true
@@ -579,6 +579,7 @@ http://script.hub/file/_start_/https://raw.githubusercontent.com/Suyu6/sub/maste
 https://raw.githubusercontent.com/RuCu6/Loon/main/Plugins/myblockads.plugin, tag=「合集2」去广告, enabled = false
 https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, tag=「合集3」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, tag=「合集4」去广告, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Badoo.lpx, tag=「合集5」去广告, enabled = true
 # 去广告单独
 https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx, tag=「12306」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Aiinquiry_remove_ads.lpx, tag=「爱企查」去广告, enabled = true
@@ -625,11 +626,11 @@ https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx, tag=「YY」去广告, 
 https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, tag=「知乎」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/ValorantBible_remove_ads.lpx, tag=「掌上瓦」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/LOL_Bible_remove_ads.lpx, tag=「掌上撸」去广告, enabled = true
-https://github.com/fmz200/wool_scripts/raw/main/Loon/plugin/XWebAds.plugin, tag=「X」网页版去广告, enabled = true
+https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/X.lpx, tag=「X」网页版去广告, enabled = true
 # 视频网站
 https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx, tag=「YouTube」去广告, enabled = true
 https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin, tag=「YouTube」字幕增强及双语模块, enabled = true
-https://github.com/BiliUniverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, tag=「哔哩哔哩粉白」去广告, enabled = true
+https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, tag=「哔哩哔哩粉白」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx, tag=「爱奇艺」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx, tag=「腾讯视频」去广告, enabled = true
 https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx, tag=「芒果」去广告, enabled = true
