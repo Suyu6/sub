@@ -259,3 +259,39 @@ DOMAIN-SUFFIX,fbcdn.net
 DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,metacdn.com
 DOMAIN-SUFFIX,metaaivm.com
+
+# AppleAI
+# === 1. Siri 与 Apple Intelligence 核心后端 ===
+DOMAIN,guzzoni.apple.com
+DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,siri.apple.com
+
+# === 2. Private Cloud Compute (PCC) 与中继通道 ===
+DOMAIN-SUFFIX,apple-relay.apple.com
+DOMAIN-SUFFIX,apple-relay.cloudflare.com
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net
+DOMAIN-SUFFIX,cp4.cloudflare.com
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+
+# === 3. 资格校验、令牌签发与防定位泄漏 ===
+DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,issuer.apple.com
+DOMAIN-SUFFIX,ropes.apple.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,ls.apple.com
+DOMAIN-SUFFIX,gdmf.apple.com
+
+# === 4. ChatGPT 扩展（Siri 调用 OpenAI 必需） ===
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN,cdn.auth0.com
+DOMAIN,challenges.cloudflare.com
+
+# === 5. 视觉智能（Visual Intelligence / Google 搜索） ===
+DOMAIN-SUFFIX,lens.google.com
+DOMAIN-SUFFIX,google.com
