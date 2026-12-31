@@ -363,7 +363,7 @@ http-request https?:\/\/.*\.iqiyi\.com\/.*authcookie= script-path=https://raw.gi
 {% if request.target == "loon" %}
 
 [General]
-#!date = 2026-12-13
+#!date = 2026-12-31
 # IPV6 启动与否
 ip-mode = ipv4-only
 ipv6-vif = off
@@ -540,9 +540,6 @@ sub.store = 127.0.0.1
 
 
 [Plugin]
-#跳过部分应用代理检测
-https://raw.githubusercontent.com/mieqq/mieqq/master/skip-proxy-lists.sgmodule, tag=跳过部分应用代理检测, enabled = true
-
 # 解锁
 http://script.hub/file/_start_/https://raw.githubusercontent.com/Suyu6/sub/master/rules/Unlock.qxrewrite/_end_/Unlock.plugin?type=qx-rewrite&target=loon-plugin, tag=「合集1」会员破解, enabled = true
 http://script.hub/file/_start_/https://raw.githubusercontent.com/yqc007/QuantumultX/master/LightBeautyCamCrack.js/_end_/LightBeautyCamCrack.plugin?type=qx-rewrite&target=loon-plugin, tag=「轻颜相机5.2.1」会员破解, enabled = false
@@ -555,86 +552,92 @@ https://github.com/Biliverse/Global/releases/latest/download/BiliBili.Global.plu
 https://github.com/Biliverse/Redirect/releases/latest/download/BiliBili.Redirect.plugin, tag=重定向「哔哩哔哩」线路, enabled = true
 https://github.com/DualSubs/Universal/releases/latest/download/DualSubs.Universal.plugin, tag=「流媒体平台」字幕增强及双语模块, enabled = true
 https://github.com/DualSubs/Spotify/releases/latest/download/DualSubs.Spotify.plugin, tag=「Spotify」歌词增强及双语模块, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Google.lpx, tag=「Google」重定向, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Block_HTTPDNS.lpx, tag=「HTTPDNS」禁止, enabled = true
-https://kelee.one/Tool/Loon/Lpx/LoonGallery.lpx, policy = B1gProxy, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Fileball_mount.lpx, tag=「Fileball」挂载增强, enabled = false
-https://kelee.one/Tool/Loon/Lpx/JD_Price.lpx, tag=「京东」比价脚本, enabled = true
+https://hub.kelee.one/plugins/Google.lpx, tag=「Google」重定向, enabled = false
+https://hub.kelee.one/plugins/Block_HTTPDNS.lpx, tag=「HTTPDNS」禁止, enabled = true
+https://hub.kelee.one/plugins/LoonGallery.lpx, policy = B1gProxy, enabled = false
+https://hub.kelee.one/plugins/Fileball_mount.lpx, tag=「Fileball」挂载增强, enabled = false
+https://hub.kelee.one/plugins/JD_Price.lpx, tag=「京东」比价脚本, enabled = true
 https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit.lpx, tag=iRingo「WeatherKit」, enabled = true
 https://github.com/NSRingo/Weather/raw/main/modules/Weather.plugin, tag=iRingo「天气」, enabled = true
 https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.plugin, tag=iRingo「定位服务」, enabled = true
 https://github.com/NSRingo/MapKit/releases/latest/download/iRingo.Maps.plugin, tag=iRingo「MapKit」, enabled = true
-https://github.com/NSRingo/TV/releases/latest/download/iRingo.TV.plugin, tag=iRingo「Apple TV」, enabled = true
+https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.plugin, tag=iRingo「Apple TV」, enabled = true
 https://github.com/NSRingo/News/releases/latest/download/iRingo.News.plugin, policy=AutoNA 🇺🇲, tag=iRingo「Apple News」, enabled = true
 https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx, tag=iRingo「WeatherKit-Rewrite」, enabled = true
 https://github.com/NSRingo/MapKit/raw/main/modules/iRingo.MapKit.Rewrite.lpx, tag=iRingo「MapKit-Rewrite」, enabled = true
-https://kelee.one/Tool/Loon/Lpx/QuickSearch.lpx, tag=「QuickSearch」增强, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Node_detection_tool.lpx, tag=「节点」检测, enabled = true
+https://hub.kelee.one/plugins/QuickSearch.lpx, tag=「QuickSearch」增强, enabled = false
+https://hub.kelee.one/plugins/Node_detection_tool.lpx, tag=「节点」检测, enabled = true
 http://script.hub/file/_start_/https://gist.githubusercontent.com/RavelloH/68ed0626dae69a1ce7c8ad6887087ea1/raw/main.snippet/_end_/main.plugin?type=qx-rewrite&target=loon-plugin&del=true&jqEnabled=truet, tag=「reddit」翻译增强, enabled = true
 https://raw.githubusercontent.com/DemoJameson/Loon.Plugins/main/trakt_simplified_chinese/trakt_simplified_chinese.plugin, tag=「trakt」增强, enabled = true
-https://kelee.one/Tool/Loon/Lpx/WARP_Node_Query.lpx, tag=「WARP」节点查询, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Weixin_external_links_unlock.lpx, tag=「微信」外链增强, enabled = true
+https://hub.kelee.one/plugins/WARP_Node_Query.lpx, tag=「WARP」节点查询, enabled = false
+https://hub.kelee.one/plugins/Weixin_external_links_unlock.lpx, tag=「微信」外链增强, enabled = true
 # 去广告合集
 http://script.hub/file/_start_/https://raw.githubusercontent.com/Suyu6/sub/master/rules/Remix.snippet/_end_/Remix.plugin?type=qx-rewrite&target=loon-plugin, tag=「合集1」去广告, enabled = true
 https://raw.githubusercontent.com/RuCu6/Loon/main/Plugins/myblockads.plugin, tag=「合集2」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/BlockAdvertisers.lpx, tag=「合集3」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Remove_ads_by_keli.lpx, tag=「合集4」去广告, enabled = true
+https://hub.kelee.one/plugins/BlockAdvertisers.lpx, tag=「合集3」去广告, enabled = true
+https://hub.kelee.one/plugins/Remove_ads_by_keli.lpx, tag=「合集4」去广告, enabled = true
 https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/Badoo.lpx, tag=「合集5」去广告, enabled = true
+https://hub.kelee.one/plugins/BlockAdvertisers.lpx
 # 去广告单独
-https://kelee.one/Tool/Loon/Lpx/12306_remove_ads.lpx, tag=「12306」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Aiinquiry_remove_ads.lpx, tag=「爱企查」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Amap_remove_ads.lpx, tag=「高德地图」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Baidu_input_method_remove_ads.lpx, tag=「百度输入法」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/BaiduNetDisk_remove_ads.lpx, tag=「百度网盘」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/BaiduMap_remove_ads.lpx, tag=「百度地图IPA版」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Cainiao_remove_ads.lpx, tag=「菜鸟裹裹」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/DiDi_remove_ads.lpx, tag=「滴滴出行」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/DouBan_remove_ads.lpx, tag=「豆瓣7.76」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Douyu_remove_ads.lpx, tag=「斗鱼」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Daily_remove_ads.lpx, tag=「剑网3推栏」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/HKDouYin_remove_ads.lpx, tag=「香港抖音」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/FenBi_remove_ads.lpx, tag=「粉笔」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/FlyerTea_remove_ads.lpx, tag=「飞客茶馆」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/GaoDing_remove_ads.lpx, tag=「稿定设计」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/DragonRead_remove_ads.lpx, tag=「番茄小说」去广告, enabled = false
-https://raw.githubusercontent.com/honue/rules/master/Loon/plugin/FanQieNovel.plugin, tag=「番茄小说」去广告2, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Himalaya_remove_ads.lpx, tag=「喜马拉雅」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/IThome_remove_ads.lpx, tag=「IThome」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Keep_remove_ads.lpx, tag=「Keep」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/KOOK_remove_ads.lpx, tag=「Kook」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/KuaiShou_remove_ads.lpx, tag=「快手」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/MaFengWo_remove_ads.lpx, tag=「马蜂窝」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/NeteaseCloudMusic_remove_ads.lpx, tag=「网易云音乐」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/TV_Assistant_remove_ads.lpx, tag=「乐播投屏」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/QiDian_remove_ads.lpx, tag=「起点」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/QQMusic_remove_ads.lpx, tag=「QQ音乐」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/RedPaper_remove_ads.lpx, tag=「小红书」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/smzdm_remove_ads.lpx, tag=「什么值得买」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Tieba_remove_ads.lpx, tag=「百度贴吧」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Reddit_remove_ads.lpx, tag=「红迪」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/TubeMax_remove_ads.lpx, policy = B1gProxy, tag=「TubeMax」去广告, enabled = false
-https://kelee.one/Tool/Loon/Lpx/Weibo_remove_ads.lpx, tag=「微博国内版」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Weixin_Official_Accounts_remove_ads.lpx, tag=「微信公众号」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/WexinMiniPrograms_Remove_ads.lpx, tag=「部分微信小程序」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Snowball_remove_ads.lpx, tag=「雪球」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Soul_remove_ads.lpx, tag=「Soul」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/PinDuoDuo_remove_ads.lpx, tag=「拼多多」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/XiaoHeiHe_remove_ads.lpx, tag=「小黑盒」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/XiaomiSpeaker_remove_ads.lpx, tag=「小米音响」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/FleaMarket_remove_ads.lpx, tag=「咸鱼」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/YY_Voice_remove_ads.lpx, tag=「YY」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Zhihu_remove_ads.lpx, tag=「知乎」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/ValorantBible_remove_ads.lpx, tag=「掌上瓦」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/LOL_Bible_remove_ads.lpx, tag=「掌上撸」去广告, enabled = true
+https://hub.kelee.one/plugins/12306_remove_ads.lpx, tag=「12306」去广告, enabled = true
+https://hub.kelee.one/plugins/Aiinquiry_remove_ads.lpx, tag=「爱企查」去广告, enabled = true
+https://hub.kelee.one/plugins/Amap_remove_ads.lpx, tag=「高德地图」去广告, enabled = true
+https://hub.kelee.one/plugins/Baidu_input_method_remove_ads.lpx, tag=「百度输入法」去广告, enabled = true
+https://hub.kelee.one/plugins/BaiduNetDisk_remove_ads.lpx, tag=「百度网盘」去广告, enabled = true
+https://hub.kelee.one/plugins/BaiduMap_remove_ads.lpx, tag=「百度地图IPA版」去广告, enabled = false
+https://hub.kelee.one/plugins/Cainiao_remove_ads.lpx, tag=「菜鸟裹裹」去广告, enabled = true
+https://hub.kelee.one/plugins/DiDi_remove_ads.lpx, tag=「滴滴出行」去广告, enabled = true
+https://hub.kelee.one/plugins/DouBan_remove_ads.lpx, tag=「豆瓣7.76」去广告, enabled = false
+https://hub.kelee.one/plugins/Douyu_remove_ads.lpx, tag=「斗鱼」去广告, enabled = false
+https://hub.kelee.one/plugins/Daily_remove_ads.lpx, tag=「剑网3推栏」去广告, enabled = false
+https://hub.kelee.one/plugins/Dewu_remove_ads.lpx, tag=「得物」去广告, enabled = false
+https://hub.kelee.one/plugins/HKDouYin_remove_ads.lpx, tag=「香港抖音」去广告, enabled = false
+https://hub.kelee.one/plugins/FenBi_remove_ads.lpx, tag=「粉笔」去广告, enabled = true
+https://hub.kelee.one/plugins/FlyerTea_remove_ads.lpx, tag=「飞客茶馆」去广告, enabled = true
+https://hub.kelee.one/plugins/JD_remove_ads.lpx, tag=「京东」去广告, enabled = true
+https://hub.kelee.one/plugins/GaoDing_remove_ads.lpx, tag=「稿定设计」去广告, enabled = false
+https://hub.kelee.one/plugins/DragonRead_remove_ads.lpx, tag=「番茄小说」去广告, enabled = false
+https://raw.githubusercontent.com/honue/rules/master/Loon/plugin/FanQieNovel.plugin, tag=「番茄小说」去广告2, enabled = false
+https://hub.kelee.one/plugins/Himalaya_remove_ads.lpx, tag=「喜马拉雅」去广告, enabled = true
+https://hub.kelee.one/plugins/MrHema_remove_ads.lpx, tag=「盒马」去广告, enabled = true
+https://hub.kelee.one/plugins/HUPU_remove_ads.lpx, tag=「虎扑」去广告, enabled = true
+https://hub.kelee.one/plugins/IThome_remove_ads.lpx, tag=「IThome」去广告, enabled = true
+https://hub.kelee.one/plugins/Keep_remove_ads.lpx, tag=「Keep」去广告, enabled = true
+https://hub.kelee.one/plugins/KOOK_remove_ads.lpx, tag=「Kook」去广告, enabled = true
+https://hub.kelee.one/plugins/KuaiShou_remove_ads.lpx, tag=「快手」去广告, enabled = true
+https://hub.kelee.one/plugins/MaFengWo_remove_ads.lpx, tag=「马蜂窝」去广告, enabled = true
+https://hub.kelee.one/plugins/NeteaseCloudMusic_remove_ads.lpx, tag=「网易云音乐」去广告, enabled = true
+https://hub.kelee.one/plugins/TV_Assistant_remove_ads.lpx, tag=「乐播投屏」去广告, enabled = true
+https://hub.kelee.one/plugins/QiDian_remove_ads.lpx, tag=「起点」去广告, enabled = true
+https://hub.kelee.one/plugins/QQMusic_remove_ads.lpx, tag=「QQ音乐」去广告, enabled = true
+https://hub.kelee.one/plugins/smzdm_remove_ads.lpx, tag=「什么值得买」去广告, enabled = true
+https://hub.kelee.one/plugins/Tieba_remove_ads.lpx, tag=「百度贴吧」去广告, enabled = true
+https://hub.kelee.one/plugins/Reddit_remove_ads.lpx, tag=「红迪」去广告, enabled = true
+https://hub.kelee.one/plugins/TubeMax_remove_ads.lpx, policy = B1gProxy, tag=「TubeMax」去广告, enabled = false
+https://hub.kelee.one/plugins/Weibo_remove_ads.lpx, tag=「微博国内版」去广告, enabled = true
+https://hub.kelee.one/plugins/MailMaster_remove_ads.lpx, tag=「网易邮箱」去广告, enabled = true
+https://hub.kelee.one/plugins/Weixin_Official_Accounts_remove_ads.lpx, tag=「微信公众号」去广告, enabled = true
+https://hub.kelee.one/plugins/WexinMiniPrograms_Remove_ads.lpx, tag=「部分微信小程序」去广告, enabled = true
+https://hub.kelee.one/plugins/Snowball_remove_ads.lpx, tag=「雪球」去广告, enabled = true
+https://hub.kelee.one/plugins/Soul_remove_ads.lpx, tag=「Soul」去广告, enabled = true
+https://hub.kelee.one/plugins/PinDuoDuo_remove_ads.lpx, tag=「拼多多」去广告, enabled = true
+https://hub.kelee.one/plugins/RedPaper_remove_ads.lpx, tag=「小红书」去广告, enabled = true
+https://hub.kelee.one/plugins/XiaoHeiHe_remove_ads.lpx, tag=「小黑盒」去广告, enabled = true
+https://hub.kelee.one/plugins/XiaomiSpeaker_remove_ads.lpx, tag=「小米音响」去广告, enabled = true
+https://hub.kelee.one/plugins/FleaMarket_remove_ads.lpx, tag=「咸鱼」去广告, enabled = true
+https://hub.kelee.one/plugins/YY_Voice_remove_ads.lpx, tag=「YY」去广告, enabled = true
+https://hub.kelee.one/plugins/Zhihu_remove_ads.lpx, tag=「知乎」去广告, enabled = true
+https://hub.kelee.one/plugins/ValorantBible_remove_ads.lpx, tag=「掌上瓦」去广告, enabled = true
+https://hub.kelee.one/plugins/LOL_Bible_remove_ads.lpx, tag=「掌上撸」去广告, enabled = true
 https://raw.githubusercontent.com/devchristian1337/loon-plugins/refs/heads/main/Plugins/X.lpx, tag=「X」网页版去广告, enabled = true
 # 视频网站
-https://kelee.one/Tool/Loon/Lpx/YouTube_remove_ads.lpx, tag=「YouTube」去广告, enabled = true
+https://hub.kelee.one/plugins/YouTube_remove_ads.lpx, tag=「YouTube」去广告, enabled = true
 https://github.com/DualSubs/YouTube/releases/latest/download/DualSubs.YouTube.plugin, tag=「YouTube」字幕增强及双语模块, enabled = true
 https://github.com/Biliverse/ADBlock/releases/latest/download/BiliBili.ADBlock.plugin, tag=「哔哩哔哩粉白」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/iQiYi_Video_remove_ads.lpx, tag=「爱奇艺」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/Tencent_Video_remove_ads.lpx, tag=「腾讯视频」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/MangoTV_remove_ads.lpx, tag=「芒果」去广告, enabled = true
-https://kelee.one/Tool/Loon/Lpx/YouKu_Video_remove_ads.lpx, tag=「优酷」去广告, enabled = true
+https://hub.kelee.one/plugins/iQiYi_Video_remove_ads.lpx, tag=「爱奇艺」去广告, enabled = true
+https://hub.kelee.one/plugins/Tencent_Video_remove_ads.lpx, tag=「腾讯视频」去广告, enabled = false
+https://hub.kelee.one/plugins/MangoTV_remove_ads.lpx, tag=「芒果」去广告, enabled = true
+https://hub.kelee.one/plugins/YouKu_Video_remove_ads.lpx, tag=「优酷」去广告, enabled = false
 # 签到
 http://script.hub/file/_start_/https://raw.githubusercontent.com/Suyu6/sub/master/rules/GetCookie.conf/_end_/GetCookie.plugin?type=qx-rewrite&target=loon-plugin, tag=「合集」签到CK一体化, enabled = true
 # 基础
@@ -835,7 +838,7 @@ https://github.com/NSRingo/WeatherKit/releases/latest/download/iRingo.WeatherKit
 https://github.com/NSRingo/Weather/raw/main/modules/Weather.snippet, tag=iRingo「天气」, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/NSRingo/LocationService/releases/latest/download/iRingo.LocationService.snippet, tag=iRingo「定位服务」, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/NSRingo/MapKit/releases/latest/download/iRingo.Maps.snippet, tag=iRingo「MapKit」, update-interval=86400, opt-parser=false, enabled=true
-https://github.com/NSRingo/TV/releases/latest/download/iRingo.TV.snippet, tag=iRingo「Apple TV」, update-interval=86400, opt-parser=false, enabled=true
+https://github.com/NSRingo/TVKit/releases/latest/download/iRingo.TVKit.snippet, tag=iRingo「Apple TV」, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/NSRingo/News/releases/latest/download/iRingo.News.snippet, tag=iRingo「Apple News」, update-interval=86400, opt-parser=false, enabled=true
 https://github.com/NSRingo/WeatherKit/raw/main/modules/iRingo.WeatherKit.Rewrite.lpx, tag=iRingo「WeatherKit-Rewrite」, update-interval=86400, opt-parser=true, enabled=true
 https://github.com/NSRingo/MapKit/raw/main/modules/iRingo.MapKit.Rewrite.lpx, tag=iRingo「MapKit-Rewrite」, update-interval=86400, opt-parser=true, enabled=true
